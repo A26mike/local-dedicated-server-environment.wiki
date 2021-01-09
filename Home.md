@@ -8,3 +8,12 @@ Move the contents of the local-dedicated-server-environment folder to your Arma 
 
 ### Step 2.
 Make a shortcut of the Dedicated_server.bat file and place the **shortcut** on the desktop for easy access.
+
+
+
+# **Adding Mods**
+
+
+
+
+
